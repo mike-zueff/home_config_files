@@ -11,7 +11,6 @@
 .cgdb
 .config/GIMP
 .config/Meltytech
-.config/Nextcloud
 .config/QtProject.conf
 .config/Trolltech.conf
 .config/Unknown Organization
@@ -104,7 +103,6 @@
 .zoom
 Downloads
 Monero
-Nextcloud
 bin
 dump
 go
